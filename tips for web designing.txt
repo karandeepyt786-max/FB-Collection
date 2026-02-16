@@ -1,0 +1,25 @@
+1.use the Different font family in every project
+
+2.use the starting font size from 16px and then use the 1.25X in the other bigger boxes or text boxes or font size or we can use the rem
+default ram in root is 16px or in font size:1rem or 2rem 3rem as you want
+
+3.for line heighting we give the line height by font size X 1.5
+
+4.use the grid in the website --> if in laptop deivide your project in laptop in column lik in laptop is 12
+in more short -->6
+in more short -->4
+
+5.spacing system-->for box spacing use the numbers in 8 line 8,16,24,32
+
+6.use the contrast in your project -->
+in main points use the better contrast or big size ,dark color that shine 
+in normal points use the light contrast or small size, light color that shine 
+
+7.use the alignment or the page divider that divide the page into two parts from between
+
+we use three types of color in project
+--main color(black and white) -->60%
+--secondary color-->30%
+--insant colors-->10%
+
+use the contrst in the font colors but use the colors that are visible 
